@@ -8,6 +8,8 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
+    <!-- Vem de carona no JwtBearer. Fixado aqui por causa da GHSA-jhxf-6qff-p2jg (negação de serviço). -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
     <PackageReference Include="Scalar.AspNetCore" />
     <!-- Necessário no projeto de inicialização para o "dotnet ef". Não vai para a publicação. -->
